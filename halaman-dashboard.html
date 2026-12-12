@@ -399,6 +399,7 @@
       <a href="#projects">Projects</a>
       <a href="#about">About Me</a>
       <a href="#contact">Contact</a>
+      <button type="button" id="logoutBtn" class="btn btn-secondary">Logout</button>
     </nav>
   </header>
 
@@ -409,7 +410,7 @@
         <span class="tag">✦ WELCOME TO MY SPACE</span>
 
         <h1>
-          Halo, aku seorang
+          Halo, Saya seorang
           <span class="gradient">Creator.</span>
         </h1>
 
@@ -424,7 +425,7 @@
             Lihat Proyek ↗
           </a>
           <a href="#about" class="btn btn-secondary">
-            Tentang Aku
+            Tentang Bagas
           </a>
         </div>
       </section>
@@ -432,7 +433,7 @@
       <section id="projects">
         <div class="section-header reveal">
           <h2>Proyek <span class="gradient">Pilihan</span></h2>
-          <p>Beberapa karya yang ingin aku bagikan.</p>
+          <p>Beberapa karya yang ingin Saya bagikan.</p>
         </div>
 
         <div class="project-grid">
@@ -441,7 +442,7 @@
             <div class="project-icon">🎮</div>
             <h3>Game Projects</h3>
             <p>
-              Kumpulan game yang aku buat dan eksperimen
+              Kumpulan game yang Saya buat dan eksperimen
               mekanik gameplay.
             </p>
             <a href="#contact">Lihat detail ↗</a>
@@ -472,7 +473,7 @@
 
       <section id="about">
         <div class="section-header reveal">
-          <h2>Tentang <span class="gradient">Aku</span></h2>
+          <h2>Tentang <span class="gradient">Bagas</span></h2>
           <p>Kenalan sedikit dengan pemilik portofolio ini.</p>
         </div>
 
@@ -481,7 +482,7 @@
           <div>
             <h3>Hey, welcome!</h3>
             <p>
-              Aku seorang kreator yang suka belajar hal baru,
+              Saya seorang kreator yang suka belajar hal baru,
               mencoba coding, membuat proyek, dan mengembangkan
               ide menjadi sesuatu yang nyata.
               Ini adalah tempat untuk menunjukkan hasil karyaku.
@@ -495,7 +496,7 @@
           <h2>Punya ide menarik?</h2>
           <p>
             Terima kasih sudah mampir ke portofolioku.
-            Kamu bisa menghubungiku di saluran WhatsApp melalui tautan di bawah ini.
+            Kamu bisa menghubungiku di saluran GitHub melalui tautan di bawah ini.
           </p>
 
           <!-- URL akunmu -->
@@ -547,6 +548,15 @@
 
     document.querySelectorAll(".reveal").forEach(element => {
       observer.observe(element);
+    });
+
+    if (localStorage.getItem("demoSession") !== "true") {
+      window.location.href = "halaman_login.html";
+    }
+
+    document.getElementById("logoutBtn").addEventListener("click", () => {
+      localStorage.removeItem("demoSession");
+      window.location.href = "halaman_login.html";
     });
   </script>
 

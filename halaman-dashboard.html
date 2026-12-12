@@ -399,7 +399,6 @@
       <a href="#projects">Projects</a>
       <a href="#about">About Me</a>
       <a href="#contact">Contact</a>
-      <button type="button" id="logoutBtn" class="btn btn-secondary">Logout</button>
     </nav>
   </header>
 
@@ -407,7 +406,7 @@
     <div class="container">
 
       <section class="hero" id="home">
-        <span class="tag">✦ WELCOME TO MY SPACE</span>
+        <span class="tag">WELCOME TO MY SPACE</span>
 
         <h1>
           Halo, Saya seorang
@@ -513,7 +512,7 @@
   </main>
 
   <footer>
-    © <span id="year"></span> MyPortfolio. Dibuat dengan ✦
+    © <span id="year"></span> MyPortfolio. Dibuat dengan sepenuh hati ❤️
   </footer>
 
   <script>
@@ -548,15 +547,6 @@
 
     document.querySelectorAll(".reveal").forEach(element => {
       observer.observe(element);
-    });
-
-    if (localStorage.getItem("demoSession") !== "true") {
-      window.location.href = "halaman_login.html";
-    }
-
-    document.getElementById("logoutBtn").addEventListener("click", () => {
-      localStorage.removeItem("demoSession");
-      window.location.href = "halaman_login.html";
     });
   </script>
 

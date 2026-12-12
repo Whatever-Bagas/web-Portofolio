@@ -1,2 +1,2 @@
-# web_profile
-saya hanya gabut makanya belajar membuat web profile untuk portofolio
+# Portofolio saya
+Di portofolio ini berisi tentang saya dan proyek saya
